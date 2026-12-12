@@ -9,7 +9,10 @@
       64
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "2b-radio-sangam-ganesha",
@@ -20,7 +23,11 @@
     "br": [
       48
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "devotional"
+    ],
+    "deleted": true
   },
   {
     "id": "2b-radio-sangam-guruvar",
@@ -31,7 +38,11 @@
     "br": [
       64
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "devotional"
+    ],
+    "deleted": true
   },
   {
     "id": "2b-radio-sangam-krishna",
@@ -42,7 +53,11 @@
     "br": [
       48
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "devotional"
+    ],
+    "deleted": true
   },
   {
     "id": "2b-radio-sangam-shiva",
@@ -53,7 +68,11 @@
     "br": [
       48
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "devotional"
+    ],
+    "deleted": true
   },
   {
     "id": "2b-radio-sangam-shri-ram",
@@ -64,7 +83,11 @@
     "br": [
       48
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "devotional"
+    ],
+    "deleted": true
   },
   {
     "id": "4lobos-bollywood-radio",
@@ -75,7 +98,10 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "60s-forever",
@@ -87,7 +113,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/60sforever.jpg"
+    "logo": "https://radiosindia.com/images/60sforever.jpg",
+    "tags": [
+      "60s"
+    ]
   },
   {
     "id": "80s-tamil-hits",
@@ -99,7 +128,11 @@
       64
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/80slogo.jpg"
+    "logo": "https://liveradios.in/wp-content/uploads/80slogo.jpg",
+    "tags": [
+      "80s",
+      "hits"
+    ]
   },
   {
     "id": "89-4-tamil-fm",
@@ -123,7 +156,11 @@
       128
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/90hd.jpg"
+    "logo": "https://liveradios.in/wp-content/uploads/90hd.jpg",
+    "tags": [
+      "90s",
+      "chill"
+    ]
   },
   {
     "id": "93-5-jamshedpur",
@@ -197,7 +234,10 @@
       255
     ],
     "language": "hindi",
-    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/06/aaj-tak-radio.jpg"
+    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/06/aaj-tak-radio.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "aakashvani",
@@ -206,7 +246,11 @@
       "https://audio-edge-fvq45.ams.d.radiomast.io/3ccc1156-fcf8-4ba7-9a0c-28e3a465e1ae?listening-from-radio-garden=1607152226837"
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/aakashvani.jpg"
+    "logo": "https://radiosindia.com/images/aakashvani.jpg",
+    "tags": [
+      "news"
+    ],
+    "offline": true
   },
   {
     "id": "aanmeega-sudar",
@@ -218,7 +262,10 @@
       128
     ],
     "language": "tamil",
-    "logo": "https://www.google.com/imgres?q=aanmeega%20sudar%20fm&imgurl=https%3A%2F%2Fproxy.zeno.fm%2Fcontent%2Fstations%2Fagxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICQ8c3ahAgMCxIOU3RhdGlvblByb2ZpbGUYgICQ8aiZnwgMogEEemVubw%2Fimage%2F%3Fu%3D1661709382000&imgrefurl=https%3A%2F%2Fzeno.fm%2Fradio%2Faanmeegasudar%2F&docid=bRQzw-00D1i9uM&tbnid=LiGtr8lbU8oYHM&vet=12ahUKEwiZjvH6z-CVAxVPd2wGHfTzGr0QnPAOegQIQhAA..i&w=1000&h=1000&hcb=2&itg=1&ved=2ahUKEwiZjvH6z-CVAxVPd2wGHfTzGr0QnPAOegQIQhAA"
+    "logo": "https://www.google.com/imgres?q=aanmeega%20sudar%20fm&imgurl=https%3A%2F%2Fproxy.zeno.fm%2Fcontent%2Fstations%2Fagxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICQ8c3ahAgMCxIOU3RhdGlvblByb2ZpbGUYgICQ8aiZnwgMogEEemVubw%2Fimage%2F%3Fu%3D1661709382000&imgrefurl=https%3A%2F%2Fzeno.fm%2Fradio%2Faanmeegasudar%2F&docid=bRQzw-00D1i9uM&tbnid=LiGtr8lbU8oYHM&vet=12ahUKEwiZjvH6z-CVAxVPd2wGHfTzGr0QnPAOegQIQhAA..i&w=1000&h=1000&hcb=2&itg=1&ved=2ahUKEwiZjvH6z-CVAxVPd2wGHfTzGr0QnPAOegQIQhAA",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "abctamil",
@@ -227,7 +274,8 @@
       "https://eu8.fastcast4u.com/proxy/ailevdcu?mp=/;"
     ],
     "language": "tamil",
-    "logo": "https://radiosindia.com/images/abctamil.jpg"
+    "logo": "https://radiosindia.com/images/abctamil.jpg",
+    "offline": true
   },
   {
     "id": "abee-radio",
@@ -295,7 +343,12 @@
     "streams": [
       "https://d3hrxqn1tritdh.cloudfront.net/6ff13de7ea9b53d7/6ff13de7ea9b53d7.m3u8"
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "news"
+    ],
+    "deleted": true,
+    "offline": true
   },
   {
     "id": "airalappuzha",
@@ -306,7 +359,11 @@
     "br": [
       94
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "ananthapurifm",
@@ -320,7 +377,10 @@
       96
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/air.jpg"
+    "logo": "https://radiosindia.com/images/air.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "air-bhopal",
@@ -328,7 +388,12 @@
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio212/chunklist.m3u8"
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "news"
+    ],
+    "deleted": true,
+    "offline": true
   },
   {
     "id": "airdevikulam",
@@ -340,7 +405,11 @@
     "exclude": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "fmrainbowkochi",
@@ -351,7 +420,10 @@
     ],
     "akv": "FM Rainbow Kochi",
     "language": "malayalam",
-    "logo": "https://dt89je83l7epy.cloudfront.net/images/fm-rainbow.jpg"
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/fm-rainbow.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "airkannur",
@@ -360,7 +432,11 @@
       "https://radio.wavespb.com/live/b82c91a395fc4a7d/b82c91a395fc4a7d.m3u8"
     ],
     "akv": "Akashvani Kannur",
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "air-kavaratti-lakshadweep",
@@ -368,7 +444,11 @@
     "streams": [
       "https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8"
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "kochifm",
@@ -379,7 +459,11 @@
     "freq": "102.3 FM",
     "akv": "Akashvani Kochi",
     "language": "malayalam",
-    "logo": "https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png"
+    "logo": "https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "air-kodai-fm",
@@ -389,7 +473,11 @@
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8"
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png"
+    "logo": "https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "aircalicut",
@@ -398,7 +486,11 @@
       "https://radio.wavespb.com/live/8321393de70015fc/8321393de70015fc.m3u8"
     ],
     "akv": "Akashvani Calicut",
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "airkozhikodefm",
@@ -408,7 +500,11 @@
     ],
     "akv": "Akashvani Kozhikode Real FM",
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/airkozhikodefm.jpg"
+    "logo": "https://radiosindia.com/images/airkozhikodefm.jpg",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "air-kozhikode-real-fm",
@@ -416,7 +512,12 @@
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio083/playlist.m3u8"
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "news"
+    ],
+    "deleted": true,
+    "offline": true
   },
   {
     "id": "air-madurai-fm",
@@ -425,7 +526,11 @@
       "https://radio.wavespb.com/live/5c28fdbb318c1f13/5c28fdbb318c1f13.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/chunklist.m3u8"
     ],
-    "language": "tamil"
+    "language": "tamil",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "airmalayalam",
@@ -438,7 +543,10 @@
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/air.jpg"
+    "logo": "https://radiosindia.com/images/air.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "manjerifm",
@@ -448,7 +556,11 @@
     ],
     "akv": "Akashvani Manjeri",
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/air.jpg"
+    "logo": "https://radiosindia.com/images/air.jpg",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "air-nagercoil",
@@ -458,7 +570,11 @@
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio129/chunklist.m3u8"
     ],
     "language": "tamil",
-    "logo": "https://www.radioindialive.com//uploads/radios/nagercoilkumarifm.png"
+    "logo": "https://www.radioindialive.com//uploads/radios/nagercoilkumarifm.png",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "air-puducherry-fm",
@@ -466,7 +582,11 @@
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio098/chunklist.m3u8"
     ],
-    "language": "tamil"
+    "language": "tamil",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "akashvanithrissur",
@@ -480,7 +600,11 @@
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/airthrissur.jpg"
+    "logo": "https://radiosindia.com/images/airthrissur.jpg",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "air-tirunelveli-fm",
@@ -490,7 +614,11 @@
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8"
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png"
+    "logo": "https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "air-tuticorin",
@@ -502,7 +630,11 @@
       79
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/1200px-Logo_of_AIR.svg_.png"
+    "logo": "https://liveradios.in/wp-content/uploads/1200px-Logo_of_AIR.svg_.png",
+    "tags": [
+      "news"
+    ],
+    "deleted": true
   },
   {
     "id": "ajithfm",
@@ -514,7 +646,10 @@
       48
     ],
     "language": "tamil",
-    "logo": "https://radiosindia.com/images/ajithfm.jpg"
+    "logo": "https://radiosindia.com/images/ajithfm.jpg",
+    "tags": [
+      "artist"
+    ]
   },
   {
     "id": "akashvani-agra",
@@ -523,7 +658,10 @@
       "https://radio.wavespb.com/live/94e6de05aa9b04b0/94e6de05aa9b04b0.m3u8"
     ],
     "language": "hindi",
-    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_568172.jpg"
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_568172.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-almora",
@@ -532,7 +670,10 @@
       "https://radio.wavespb.com/live/38719309b3b91cdc/38719309b3b91cdc.m3u8"
     ],
     "language": "hindi",
-    "logo": "https://dt89je83l7epy.cloudfront.net/images/airvadodara.jpg"
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/airvadodara.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-alwar",
@@ -541,7 +682,10 @@
       "https://radio.wavespb.com/live/67a9516c2ccd3fd5/67a9516c2ccd3fd5.m3u8"
     ],
     "language": "hindi",
-    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_483257.jpg"
+    "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_483257.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-ambikapur",
@@ -549,7 +693,10 @@
     "streams": [
       "https://radio.wavespb.com/live/d212d057ad2d0fcb/d212d057ad2d0fcb.m3u8"
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-ayodhya",
@@ -559,7 +706,10 @@
     ],
     "language": "hindi",
     "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_568172.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-balaghat",
@@ -568,7 +718,10 @@
       "https://radio.wavespb.com/live/971411cf78525ddb/971411cf78525ddb.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-banswara",
@@ -577,7 +730,10 @@
       "https://radio.wavespb.com/live/775687c68323aecb/775687c68323aecb.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-bareilly",
@@ -586,7 +742,10 @@
       "https://radio.wavespb.com/live/e323812d96d7881d/e323812d96d7881d.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-betul",
@@ -595,7 +754,10 @@
       "https://radio.wavespb.com/live/4cfe5f1045c8a0d9/4cfe5f1045c8a0d9.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-bhaderwah",
@@ -604,7 +766,10 @@
       "https://radio.wavespb.com/live/92100ec0c2058b1a/92100ec0c2058b1a.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-bhagalpur",
@@ -613,7 +778,10 @@
       "https://radio.wavespb.com/live/a8c78a8fe3ebebb9/a8c78a8fe3ebebb9.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-bikaner",
@@ -622,7 +790,10 @@
       "https://radio.wavespb.com/live/e2588cb0ff825cd9/e2588cb0ff825cd9.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-bilaspur",
@@ -631,7 +802,10 @@
       "https://radio.wavespb.com/live/10dd6162d75fb6a4/10dd6162d75fb6a4.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-chaibasa",
@@ -640,7 +814,10 @@
       "https://radio.wavespb.com/live/4b077b809c20f314/4b077b809c20f314.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-chandigarh",
@@ -649,7 +826,10 @@
       "https://radio.wavespb.com/live/db4a912ff7882d9d/db4a912ff7882d9d.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-chhatarpur",
@@ -658,7 +838,10 @@
       "https://radio.wavespb.com/live/f2085bd3baa1df6e/f2085bd3baa1df6e.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-chhattisgarh",
@@ -667,7 +850,10 @@
       "https://radio.wavespb.com/live/5ed52a2deec8534e/5ed52a2deec8534e.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-chhindwara",
@@ -676,7 +862,10 @@
       "https://radio.wavespb.com/live/cd036f6c29b7c386/cd036f6c29b7c386.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-chittorgarh",
@@ -685,7 +874,11 @@
       "https://radio.wavespb.com/live/227618c9892db107/227618c9892db107.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ],
+    "offline": true
   },
   {
     "id": "akashvani-churu",
@@ -694,7 +887,10 @@
       "https://radio.wavespb.com/live/c6506b14b519d47c/c6506b14b519d47c.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-coimbatore",
@@ -703,7 +899,10 @@
       "https://radio.wavespb.com/live/a6eec8ec7d6ee49d/a6eec8ec7d6ee49d.m3u8"
     ],
     "language": "tamil",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-daltonganj",
@@ -712,7 +911,10 @@
       "https://radio.wavespb.com/live/d94a676236c31713/d94a676236c31713.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-darbhanga",
@@ -721,7 +923,10 @@
       "https://radio.wavespb.com/live/8e074285599ed45d/8e074285599ed45d.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-dehradun",
@@ -731,7 +936,10 @@
     ],
     "language": "hindi",
     "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_568172.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-dharamshala",
@@ -740,7 +948,10 @@
       "https://radio.wavespb.com/live/c3ae5f110a14d3ba/c3ae5f110a14d3ba.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-dharmapuri",
@@ -749,7 +960,10 @@
       "https://radio.wavespb.com/live/36378083c1be092b/36378083c1be092b.m3u8"
     ],
     "language": "tamil",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-gorakhpur",
@@ -758,7 +972,10 @@
       "https://radio.wavespb.com/live/90f2250fec262bde/90f2250fec262bde.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-guna",
@@ -768,7 +985,10 @@
     ],
     "language": "hindi",
     "logo": "https://dt89je83l7epy.cloudfront.net/images/airsurat.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-gwalior",
@@ -777,7 +997,10 @@
       "https://radio.wavespb.com/live/4934ba16034cf481/4934ba16034cf481.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-hamirpur-fm",
@@ -786,7 +1009,10 @@
       "https://radio.wavespb.com/live/51244bb8a94ec8ec/51244bb8a94ec8ec.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-hazaribagh",
@@ -795,7 +1021,10 @@
       "https://radio.wavespb.com/live/db054b48293b8eb4/db054b48293b8eb4.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-hisar",
@@ -804,7 +1033,10 @@
       "https://radio.wavespb.com/live/d3f37eacc0dc6495/d3f37eacc0dc6495.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-indore",
@@ -813,7 +1045,10 @@
       "https://radio.wavespb.com/live/da462cf24c40a65a/da462cf24c40a65a.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-jabalpur",
@@ -822,7 +1057,10 @@
       "https://radio.wavespb.com/live/ccb18878a5e0399a/ccb18878a5e0399a.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-jabalpur-fm",
@@ -831,7 +1069,10 @@
       "https://radio.wavespb.com/live/aacc7664f1a72d2b/aacc7664f1a72d2b.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-jagdalpur",
@@ -840,7 +1081,10 @@
       "https://radio.wavespb.com/live/aa855ed471f04f02/aa855ed471f04f02.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-jaipur",
@@ -849,7 +1093,10 @@
       "https://radio.wavespb.com/live/ad081b4086797344/ad081b4086797344.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-jaisalmer",
@@ -858,7 +1105,10 @@
       "https://radio.wavespb.com/live/54f9c9d68de4282b/54f9c9d68de4282b.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-jammu",
@@ -867,7 +1117,10 @@
       "https://radio.wavespb.com/live/42c7dca503e95fec/42c7dca503e95fec.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-jamshedpur",
@@ -876,7 +1129,10 @@
       "https://radio.wavespb.com/live/c27e3dffec59b473/c27e3dffec59b473.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-jhalawar",
@@ -885,7 +1141,10 @@
       "https://radio.wavespb.com/live/fdba5613a31b678b/fdba5613a31b678b.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-jhansi",
@@ -894,7 +1153,10 @@
       "https://radio.wavespb.com/live/f8f027390a964141/f8f027390a964141.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-jodhpur",
@@ -904,7 +1166,10 @@
     ],
     "language": "hindi",
     "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_568172.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-jodhpur-sun-city-fm",
@@ -913,7 +1178,10 @@
       "https://radio.wavespb.com/live/23ae73f45ccdd42d/23ae73f45ccdd42d.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-kanpur",
@@ -922,7 +1190,10 @@
       "https://radio.wavespb.com/live/278ca8613f27411e/278ca8613f27411e.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-karaikal",
@@ -932,7 +1203,10 @@
     ],
     "language": "tamil",
     "logo": "https://dt89je83l7epy.cloudfront.net/images/airkodaikanal.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-khandwa",
@@ -942,7 +1216,10 @@
     ],
     "language": "hindi",
     "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_483257.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-kota",
@@ -951,7 +1228,10 @@
       "https://radio.wavespb.com/live/b5004d73a5aa6787/b5004d73a5aa6787.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-kotputli",
@@ -960,7 +1240,10 @@
       "https://radio.wavespb.com/live/db62c9a589f741ac/db62c9a589f741ac.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-kurukshetra",
@@ -969,7 +1252,10 @@
       "https://radio.wavespb.com/live/f71ea3f12ae3111c/f71ea3f12ae3111c.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-lucknow",
@@ -978,7 +1264,10 @@
       "https://radio.wavespb.com/live/75c01e54cb46ad29/75c01e54cb46ad29.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-mathura",
@@ -988,7 +1277,10 @@
     ],
     "language": "hindi",
     "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_483257.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-mount-abu",
@@ -997,7 +1289,10 @@
       "https://radio.wavespb.com/live/550cfb9bbee7b16d/550cfb9bbee7b16d.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-nagaur",
@@ -1006,7 +1301,10 @@
       "https://radio.wavespb.com/live/09cb9a0f39768901/09cb9a0f39768901.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-najibabad",
@@ -1015,7 +1313,10 @@
       "https://radio.wavespb.com/live/4aaa85cab056e9c1/4aaa85cab056e9c1.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-obra",
@@ -1025,7 +1326,10 @@
     ],
     "language": "hindi",
     "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_568172.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-ooty",
@@ -1034,7 +1338,10 @@
       "https://radio.wavespb.com/live/e2ac3971fdada7d1/e2ac3971fdada7d1.m3u8"
     ],
     "language": "tamil",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-patna",
@@ -1044,7 +1351,10 @@
     ],
     "language": "hindi",
     "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_483257.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-prayagraj",
@@ -1053,7 +1363,10 @@
       "https://radio.wavespb.com/live/7427fdb9d3f69c5d/7427fdb9d3f69c5d.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-puducherry",
@@ -1062,7 +1375,10 @@
       "https://radio.wavespb.com/live/6b93ba50696fddcd/6b93ba50696fddcd.m3u8"
     ],
     "language": "tamil",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-purnia-bihar",
@@ -1072,7 +1388,10 @@
     ],
     "language": "hindi",
     "logo": "https://dt89je83l7epy.cloudfront.net/images/airsurat.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-raigarh",
@@ -1081,7 +1400,10 @@
       "https://radio.wavespb.com/live/23671ec22696bc20/23671ec22696bc20.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-rampur",
@@ -1090,7 +1412,10 @@
       "https://radio.wavespb.com/live/bc3b1ad27f1e2fda/bc3b1ad27f1e2fda.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-ranchi",
@@ -1100,7 +1425,10 @@
     ],
     "language": "hindi",
     "logo": "https://radiosindia.com/images/air.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-rewa",
@@ -1110,7 +1438,10 @@
     ],
     "language": "hindi",
     "logo": "https://radiosindia.com/images/airnews.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-rohtak",
@@ -1119,7 +1450,10 @@
       "https://radio.wavespb.com/live/d617676f1e7ac0a1/d617676f1e7ac0a1.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-sagar",
@@ -1129,7 +1463,10 @@
     ],
     "language": "hindi",
     "logo": "https://dt89je83l7epy.cloudfront.net/images/RADIO_483257.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-sasaram",
@@ -1138,7 +1475,10 @@
       "https://radio.wavespb.com/live/cd626d48acead509/cd626d48acead509.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-sawai-madhopur",
@@ -1147,7 +1487,10 @@
       "https://radio.wavespb.com/live/9f2c9cb132d3ae49/9f2c9cb132d3ae49.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-shahdol",
@@ -1156,7 +1499,10 @@
       "https://radio.wavespb.com/live/0f046e291da2017b/0f046e291da2017b.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-shimla",
@@ -1165,7 +1511,10 @@
       "https://radio.wavespb.com/live/0b6f48bb61b49957/0b6f48bb61b49957.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-shimla-fm",
@@ -1174,7 +1523,10 @@
       "https://radio.wavespb.com/live/66f234a8585d2fe0/66f234a8585d2fe0.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-suratgarh",
@@ -1184,7 +1536,10 @@
     ],
     "language": "hindi",
     "logo": "https://dt89je83l7epy.cloudfront.net/images/airsurat.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-tamil-nadu",
@@ -1193,7 +1548,10 @@
       "https://radio.wavespb.com/live/d533f2af4f49bd6f/d533f2af4f49bd6f.m3u8"
     ],
     "language": "tamil",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-tiruchirapalli",
@@ -1202,7 +1560,10 @@
       "https://radio.wavespb.com/live/bd8f073da8cde368/bd8f073da8cde368.m3u8"
     ],
     "language": "tamil",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-tiruchirappalli-fm",
@@ -1211,7 +1572,10 @@
       "https://radio.wavespb.com/live/340834aaac8e1081/340834aaac8e1081.m3u8"
     ],
     "language": "tamil",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-udaipur",
@@ -1220,7 +1584,10 @@
       "https://radio.wavespb.com/live/85190aca16096832/85190aca16096832.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-udaipur-fm-lake-city",
@@ -1229,7 +1596,10 @@
       "https://radio.wavespb.com/live/71d3cbef594e01a9/71d3cbef594e01a9.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-ujjain",
@@ -1242,7 +1612,10 @@
     ],
     "language": "hindi",
     "logo": "https://dt89je83l7epy.cloudfront.net/images/air-gujarati.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "akashvani-varanasi",
@@ -1251,7 +1624,10 @@
       "https://radio.wavespb.com/live/43290b0b741fd08f/43290b0b741fd08f.m3u8"
     ],
     "language": "hindi",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "all4masti",
@@ -1272,7 +1648,10 @@
     ],
     "language": "malayalam",
     "logo": "https://radiosindia.com/images/amenradio.jpg",
-    "deleted": true
+    "deleted": true,
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "american-tamil-radio",
@@ -1380,7 +1759,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/arijitsingh.jpg"
+    "logo": "https://radiosindia.com/images/arijitsingh.jpg",
+    "tags": [
+      "artist"
+    ]
   },
   {
     "id": "arni-city-fm",
@@ -1449,7 +1831,10 @@
       128
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/auralradio.jpg"
+    "logo": "https://radiosindia.com/images/auralradio.jpg",
+    "tags": [
+      "chill"
+    ]
   },
   {
     "id": "aural-oldies",
@@ -1463,7 +1848,10 @@
       128
     ],
     "language": "malayalam",
-    "logo": "https://zeno.fm/favicon.ico"
+    "logo": "https://zeno.fm/favicon.ico",
+    "tags": [
+      "retro"
+    ]
   },
   {
     "id": "aural-radio",
@@ -1533,7 +1921,10 @@
     "br": [
       128
     ],
-    "language": "tamil"
+    "language": "tamil",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "bbcasiannetwork",
@@ -1579,7 +1970,10 @@
     "br": [
       128
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "bhakti-sagar-durga-maa",
@@ -1591,7 +1985,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241003_181756353.jpg?alt=media&token=175d1625-9225-4539-99d0-56481348eb18"
+    "logo": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241003_181756353.jpg?alt=media&token=175d1625-9225-4539-99d0-56481348eb18",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "bhakti-world-hanuman",
@@ -1602,7 +1999,11 @@
     "br": [
       64
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "devotional"
+    ],
+    "deleted": true
   },
   {
     "id": "bhakti-world-media-shri-ram",
@@ -1614,7 +2015,11 @@
       48
     ],
     "language": "hindi",
-    "logo": "https://drive.google.com/file/d/1AvrK1Av0kBCGWQyM3h-ZrshIEH70s91J/view?usp=drive_link"
+    "logo": "https://drive.google.com/file/d/1AvrK1Av0kBCGWQyM3h-ZrshIEH70s91J/view?usp=drive_link",
+    "tags": [
+      "devotional"
+    ],
+    "deleted": true
   },
   {
     "id": "bhaktisudha",
@@ -1638,7 +2043,11 @@
       64
     ],
     "language": "hindi",
-    "logo": "https://drive.google.com/file/d/1oMw8yNTt4H528Wsqjt3UjiM0pIuA9sIf/view?usp=drive_link"
+    "logo": "https://drive.google.com/file/d/1oMw8yNTt4H528Wsqjt3UjiM0pIuA9sIf/view?usp=drive_link",
+    "tags": [
+      "devotional"
+    ],
+    "deleted": true
   },
   {
     "id": "bharat-fm",
@@ -1694,7 +2103,11 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://indiaradio.in/images/stations/1779429187.webp"
+    "logo": "https://indiaradio.in/images/stations/1779429187.webp",
+    "tags": [
+      "2000s",
+      "hits"
+    ]
   },
   {
     "id": "bollywood-2000s",
@@ -1706,7 +2119,11 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://indiaradio.in/images/stations/1779429187.webp"
+    "logo": "https://indiaradio.in/images/stations/1779429187.webp",
+    "tags": [
+      "2000s",
+      "hits"
+    ]
   },
   {
     "id": "bollywood-2010s",
@@ -1718,7 +2135,11 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://indiaradio.in/images/stations/1779429187.webp"
+    "logo": "https://indiaradio.in/images/stations/1779429187.webp",
+    "tags": [
+      "2010s",
+      "hits"
+    ]
   },
   {
     "id": "bollywood-90s-radio",
@@ -1730,7 +2151,11 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/bollywoodradio.jpg"
+    "logo": "https://radiosindia.com/images/bollywoodradio.jpg",
+    "tags": [
+      "90s",
+      "hits"
+    ]
   },
   {
     "id": "bollywood-alka-yagnik",
@@ -1741,7 +2166,11 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits",
+      "artist"
+    ]
   },
   {
     "id": "bollywood-classic-songs",
@@ -1752,7 +2181,11 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "retro",
+      "hits"
+    ]
   },
   {
     "id": "bollywood-dance",
@@ -1764,7 +2197,11 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/bollywoodradios.jpg"
+    "logo": "https://radiosindia.com/images/bollywoodradios.jpg",
+    "tags": [
+      "hits",
+      "dance"
+    ]
   },
   {
     "id": "bollywood-diwali-party",
@@ -1775,7 +2212,11 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits",
+      "dance"
+    ]
   },
   {
     "id": "bollywood-love",
@@ -1786,7 +2227,11 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "romantic",
+      "hits"
+    ]
   },
   {
     "id": "bollywood-mix",
@@ -1797,7 +2242,10 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "bollywood-neha-kakkar",
@@ -1808,7 +2256,10 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "bollywood-sonu-nigam",
@@ -1819,7 +2270,11 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits",
+      "artist"
+    ]
   },
   {
     "id": "bollywood-vishal-shekhar",
@@ -1830,7 +2285,10 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "bollywood-workout",
@@ -1841,7 +2299,10 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "bollywoodandbeyond",
@@ -1877,7 +2338,10 @@
       256
     ],
     "language": "hindi",
-    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/bombay-beats.png"
+    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/bombay-beats.png",
+    "tags": [
+      "dance"
+    ]
   },
   {
     "id": "bombaybeats",
@@ -1946,7 +2410,10 @@
       "https://radio.wavespb.com/live/b20ff2fc0bb34b3d/b20ff2fc0bb34b3d.m3u8"
     ],
     "language": "tamil",
-    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/chennai-rainbow.png"
+    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/chennai-rainbow.png",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "chillax-fm",
@@ -1992,7 +2459,11 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "devotional",
+      "retro"
+    ]
   },
   {
     "id": "covai-fm",
@@ -2015,7 +2486,10 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "dance"
+    ]
   },
   {
     "id": "deshavanifm",
@@ -2024,7 +2498,8 @@
       "https://fm.saksoftlabs.com/radio.mp3"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/deshavanifm.jpg"
+    "logo": "https://radiosindia.com/images/deshavanifm.jpg",
+    "offline": true
   },
   {
     "id": "desi-hits-2000s",
@@ -2035,7 +2510,11 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "2000s",
+      "hits"
+    ]
   },
   {
     "id": "swarnanjalidevotionalradio",
@@ -2046,7 +2525,10 @@
     "br": [
       128
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "dharisanam-fm",
@@ -2082,7 +2564,8 @@
       64
     ],
     "language": "hindi",
-    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/05/diverse-fm-hindi.jpg"
+    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/05/diverse-fm-hindi.jpg",
+    "offline": true
   },
   {
     "id": "dvnradio",
@@ -2140,7 +2623,11 @@
       128
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/evergreen-tamil-radio.jpg"
+    "logo": "https://liveradios.in/wp-content/uploads/evergreen-tamil-radio.jpg",
+    "tags": [
+      "retro",
+      "chill"
+    ]
   },
   {
     "id": "eye-tamil-radio",
@@ -2175,7 +2662,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/05/filmy-mirchi-hindi.jpg"
+    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/05/filmy-mirchi-hindi.jpg",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "fm-city-100-1",
@@ -2195,7 +2685,11 @@
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/chunklist.m3u8"
     ],
-    "language": "tamil"
+    "language": "tamil",
+    "tags": [
+      "retro",
+      "news"
+    ]
   },
   {
     "id": "fm-gold-mumbai",
@@ -2207,7 +2701,11 @@
       32
     ],
     "language": "hindi",
-    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/07/fmgold-mumbai.jpg"
+    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/07/fmgold-mumbai.jpg",
+    "tags": [
+      "retro",
+      "news"
+    ]
   },
   {
     "id": "fm-gold-tamil",
@@ -2218,7 +2716,11 @@
     "br": [
       80
     ],
-    "language": "tamil"
+    "language": "tamil",
+    "tags": [
+      "retro",
+      "news"
+    ]
   },
   {
     "id": "fm-rainbow-coimbatore",
@@ -2226,7 +2728,10 @@
     "streams": [
       "https://radio.wavespb.com/live/3622d8d5aa1809b2/3622d8d5aa1809b2.m3u8"
     ],
-    "language": "tamil"
+    "language": "tamil",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "fm-rainbow-kanpur",
@@ -2234,7 +2739,10 @@
     "streams": [
       "https://radio.wavespb.com/live/c0df5324304ad39e/c0df5324304ad39e.m3u8"
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "fm-rainbow-lucknow",
@@ -2243,7 +2751,10 @@
       "https://radio.wavespb.com/live/81c465a355a1ea65/81c465a355a1ea65.m3u8"
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/fmrainbowlucknow.jpg"
+    "logo": "https://radiosindia.com/images/fmrainbowlucknow.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "fm-rainbow-patna",
@@ -2252,7 +2763,10 @@
       "https://radio.wavespb.com/live/cef8ad34fec1c9d9/cef8ad34fec1c9d9.m3u8"
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/fmrainbowpatna.jpg"
+    "logo": "https://radiosindia.com/images/fmrainbowpatna.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "fm-rainbow-puducherry",
@@ -2261,7 +2775,10 @@
       "https://radio.wavespb.com/live/0e2a3509c6d25e11/0e2a3509c6d25e11.m3u8"
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/fmrainbow-puducherry.jpg"
+    "logo": "https://liveradios.in/wp-content/uploads/fmrainbow-puducherry.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "fm-rainbow-ranchi",
@@ -2269,7 +2786,10 @@
     "streams": [
       "https://radio.wavespb.com/live/af6f533f997d4ae1/af6f533f997d4ae1.m3u8"
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "fm-rainbow-tirunelveli",
@@ -2278,7 +2798,10 @@
       "https://radio.wavespb.com/live/a8b9f00a52568fbd/a8b9f00a52568fbd.m3u8"
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/fmrainbowrirunelveli.jpg"
+    "logo": "https://liveradios.in/wp-content/uploads/fmrainbowrirunelveli.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "fmrainbowtamil",
@@ -2313,7 +2836,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://cdn.instant.audio/images/logos/emisora-org-es/free-top-100.png"
+    "logo": "https://cdn.instant.audio/images/logos/emisora-org-es/free-top-100.png",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "friendstamilfm",
@@ -2372,7 +2898,10 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "ghazal"
+    ]
   },
   {
     "id": "ghazals-zeno",
@@ -2383,7 +2912,10 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "ghazal"
+    ]
   },
   {
     "id": "globalradio",
@@ -2418,7 +2950,8 @@
       "http://108.170.51.230:8010/stream"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/greenradio.jpg"
+    "logo": "https://radiosindia.com/images/greenradio.jpg",
+    "offline": true
   },
   {
     "id": "gurgaon-ki-awaaz-fm",
@@ -2430,7 +2963,8 @@
       64
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/gurgaonkiawaaz.jpg"
+    "logo": "https://radiosindia.com/images/gurgaonkiawaaz.jpg",
+    "deleted": true
   },
   {
     "id": "hallos-radio",
@@ -2453,7 +2987,10 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "dance"
+    ]
   },
   {
     "id": "harris-jayaraj-fm",
@@ -2465,7 +3002,10 @@
       128
     ],
     "language": "tamil",
-    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu0Xa8cF-N_EHLVSVqguO04mUpLq_Hg1WSnCcpcSbgwtZkS6_6eKb7swgcTtqwMsqaBu-YM2XK82CnIhzmGgeE0Ns7IiaVhuyI_4H9ghxHRMbVi6XFC24k82QBH7RckXG8RS74jJfPSNyK8OIBLb15li4yAFDaCqC-2hPD_Oaq2pQx996ruKda3sx8UTc/s320/Tamil.png"
+    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu0Xa8cF-N_EHLVSVqguO04mUpLq_Hg1WSnCcpcSbgwtZkS6_6eKb7swgcTtqwMsqaBu-YM2XK82CnIhzmGgeE0Ns7IiaVhuyI_4H9ghxHRMbVi6XFC24k82QBH7RckXG8RS74jJfPSNyK8OIBLb15li4yAFDaCqC-2hPD_Oaq2pQx996ruKda3sx8UTc/s320/Tamil.png",
+    "tags": [
+      "artist"
+    ]
   },
   {
     "id": "harris-jeyaraj",
@@ -2477,7 +3017,10 @@
       128
     ],
     "language": "tamil",
-    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu0Xa8cF-N_EHLVSVqguO04mUpLq_Hg1WSnCcpcSbgwtZkS6_6eKb7swgcTtqwMsqaBu-YM2XK82CnIhzmGgeE0Ns7IiaVhuyI_4H9ghxHRMbVi6XFC24k82QBH7RckXG8RS74jJfPSNyK8OIBLb15li4yAFDaCqC-2hPD_Oaq2pQx996ruKda3sx8UTc/s320/Tamil.png"
+    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu0Xa8cF-N_EHLVSVqguO04mUpLq_Hg1WSnCcpcSbgwtZkS6_6eKb7swgcTtqwMsqaBu-YM2XK82CnIhzmGgeE0Ns7IiaVhuyI_4H9ghxHRMbVi6XFC24k82QBH7RckXG8RS74jJfPSNyK8OIBLb15li4yAFDaCqC-2hPD_Oaq2pQx996ruKda3sx8UTc/s320/Tamil.png",
+    "tags": [
+      "artist"
+    ]
   },
   {
     "id": "hawamahal-radio",
@@ -2535,7 +3078,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/07/hindi-gold-radio.jpg"
+    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/07/hindi-gold-radio.jpg",
+    "tags": [
+      "retro"
+    ]
   },
   {
     "id": "hindi-retro",
@@ -2547,7 +3093,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/hindiretro.jpg"
+    "logo": "https://radiosindia.com/images/hindiretro.jpg",
+    "tags": [
+      "retro"
+    ]
   },
   {
     "id": "hindvani-fm",
@@ -2565,7 +3114,11 @@
       "https://stream.radiojar.com/3yygc0pwuueuv"
     ],
     "geo": "AE",
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "hits"
+    ],
+    "offline": true
   },
   {
     "id": "hits-fm-91-2",
@@ -2576,7 +3129,10 @@
     "br": [
       48
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "hits-of-lata-mangeshkar",
@@ -2587,7 +3143,11 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits",
+      "artist"
+    ]
   },
   {
     "id": "hitsbollywood",
@@ -2644,7 +3204,11 @@
       "https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f"
     ],
     "language": "tamil",
-    "logo": "https://southradios.com/assets/images/logo/logo90.webp"
+    "logo": "https://southradios.com/assets/images/logo/logo90.webp",
+    "tags": [
+      "artist"
+    ],
+    "offline": true
   },
   {
     "id": "ilctamil",
@@ -2676,7 +3240,8 @@
       "https://indianlink1.radioca.st/;"
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/indianlinkradio.jpg"
+    "logo": "https://radiosindia.com/images/indianlinkradio.jpg",
+    "offline": true
   },
   {
     "id": "instrumental-music-radio",
@@ -2688,7 +3253,10 @@
       128
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/instrumental.jpg"
+    "logo": "https://liveradios.in/wp-content/uploads/instrumental.jpg",
+    "tags": [
+      "classical"
+    ]
   },
   {
     "id": "isai-fm",
@@ -2771,7 +3339,10 @@
       64
     ],
     "language": "hindi",
-    "logo": "https://2.bp.blogspot.com/--Sf8_YR_-1g/W0wmoSHSHMI/AAAAAAAAABw/CMaNnJnUrcIg-u1p6CT2AcUbowJ8vWFKQCK4BGAYYCw/s1600/IMG-20180715-WA0000.jpg"
+    "logo": "https://2.bp.blogspot.com/--Sf8_YR_-1g/W0wmoSHSHMI/AAAAAAAAABw/CMaNnJnUrcIg-u1p6CT2AcUbowJ8vWFKQCK4BGAYYCw/s1600/IMG-20180715-WA0000.jpg",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "jesus-radio-malayalam",
@@ -2782,7 +3353,10 @@
     "br": [
       128
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "jn-fm-tamil",
@@ -2806,7 +3380,10 @@
       128
     ],
     "language": "tamil",
-    "logo": "https://www.wix.com/favicon.ico"
+    "logo": "https://www.wix.com/favicon.ico",
+    "tags": [
+      "retro"
+    ]
   },
   {
     "id": "junefm",
@@ -2842,11 +3419,14 @@
     "br": [
       691
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "news"
+    ]
   },
   {
-    "id": "kairaly-tv",
-    "name": "Kairaly TV",
+    "id": "kairali-tv",
+    "name": "Kairali TV",
     "tv": true,
     "streams": [
       "https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8"
@@ -2898,7 +3478,8 @@
       "https://psrlive2.listenon.in/kavi?station=kaviyarasarradio"
     ],
     "language": "tamil",
-    "logo": "https://radiosindia.com/images/kannadaradio.jpg"
+    "logo": "https://radiosindia.com/images/kannadaradio.jpg",
+    "offline": true
   },
   {
     "id": "karunasairadio",
@@ -2928,7 +3509,8 @@
       "https://stream.zeno.fm/mfn3gkbvty8uv"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/keralafm.jpg"
+    "logo": "https://radiosindia.com/images/keralafm.jpg",
+    "offline": true
   },
   {
     "id": "kishore-kumar-radio",
@@ -2940,7 +3522,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/kishorekumarradio.jpg"
+    "logo": "https://radiosindia.com/images/kishorekumarradio.jpg",
+    "tags": [
+      "artist"
+    ]
   },
   {
     "id": "kjyesudas",
@@ -2951,7 +3536,11 @@
     "br": [
       128
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "hits",
+      "artist"
+    ]
   },
   {
     "id": "ks-chitra",
@@ -2963,7 +3552,10 @@
       80
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png"
+    "logo": "https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png",
+    "tags": [
+      "artist"
+    ]
   },
   {
     "id": "chitrahitsmalayalam",
@@ -2974,7 +3566,11 @@
     "br": [
       128
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "hits",
+      "artist"
+    ]
   },
   {
     "id": "kummalamradio",
@@ -2998,7 +3594,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/latamangeshkarradio.jpg"
+    "logo": "https://radiosindia.com/images/latamangeshkarradio.jpg",
+    "tags": [
+      "artist"
+    ]
   },
   {
     "id": "lifefmkarur",
@@ -3065,7 +3664,10 @@
     "br": [
       192
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "retro"
+    ]
   },
   {
     "id": "lyca-radio-1458-am",
@@ -3182,7 +3784,8 @@
       "https://live.sarrit.com:8010/mazhavilfm"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/mazhavilfm.jpg"
+    "logo": "https://radiosindia.com/images/mazhavilfm.jpg",
+    "offline": true
   },
   {
     "id": "mbc-radio-mauritius",
@@ -3222,7 +3825,8 @@
       "https://gains.reviveradio.net/proxy/menorah?mp=/stream"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/menorahradio.jpg"
+    "logo": "https://radiosindia.com/images/menorahradio.jpg",
+    "offline": true
   },
   {
     "id": "minnal-fm",
@@ -3245,7 +3849,11 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "romantic",
+      "hits"
+    ]
   },
   {
     "id": "mirchi-top-20",
@@ -3257,7 +3865,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/mirchitop20.jpg"
+    "logo": "https://radiosindia.com/images/mirchitop20.jpg",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "mixify-bollywood",
@@ -3268,7 +3879,10 @@
     "br": [
       64
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "mixify-hindi-hits",
@@ -3279,7 +3893,10 @@
     "br": [
       64
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "mohammed-rafi",
@@ -3290,7 +3907,10 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "artist"
+    ]
   },
   {
     "id": "mohan-radio",
@@ -3325,7 +3945,10 @@
       128
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/favicon.ico"
+    "logo": "https://radiosindia.com/images/favicon.ico",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "mohobbat-radio",
@@ -3360,7 +3983,10 @@
     "br": [
       112
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "artist"
+    ]
   },
   {
     "id": "mukil-fm",
@@ -3430,7 +4056,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "http://zeno.fm/favicon.ico"
+    "logo": "http://zeno.fm/favicon.ico",
+    "tags": [
+      "dance"
+    ]
   },
   {
     "id": "my-radio-dj",
@@ -3442,7 +4071,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "http://zeno.fm/favicon.ico"
+    "logo": "http://zeno.fm/favicon.ico",
+    "tags": [
+      "dance"
+    ]
   },
   {
     "id": "myradio90fm",
@@ -3464,7 +4096,10 @@
     "br": [
       128
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "naadanchaaya",
@@ -3506,7 +4141,11 @@
       "https://stream.zeno.fm/w9kku8utuy8uv"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/njanmalayalibhakthi.jpg"
+    "logo": "https://radiosindia.com/images/njanmalayalibhakthi.jpg",
+    "tags": [
+      "devotional"
+    ],
+    "offline": true
   },
   {
     "id": "njsunriseradio",
@@ -3529,7 +4168,12 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "90s",
+      "retro",
+      "hits"
+    ]
   },
   {
     "id": "np-24-radio",
@@ -3574,7 +4218,10 @@
       64
     ],
     "language": "tamil",
-    "logo": "https://onlineradiohub.com/wp-content/uploads/2024/01/om-radio.jpg"
+    "logo": "https://onlineradiohub.com/wp-content/uploads/2024/01/om-radio.jpg",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "omrradio",
@@ -3583,7 +4230,8 @@
       "https://stream.zeno.fm/x2baeup395quv"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/omrradio.jpg"
+    "logo": "https://radiosindia.com/images/omrradio.jpg",
+    "offline": true
   },
   {
     "id": "radioonattukara",
@@ -3605,7 +4253,8 @@
       "https://streamer.radio.co/s8d5f06a3d/listen"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/paattupetti.jpg"
+    "logo": "https://radiosindia.com/images/paattupetti.jpg",
+    "offline": true
   },
   {
     "id": "peaceradio",
@@ -3736,7 +4385,8 @@
       "https://streams.radio.co/s4e89ff5bd/listen"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/puthiyerushalemradio.jpg"
+    "logo": "https://radiosindia.com/images/puthiyerushalemradio.jpg",
+    "offline": true
   },
   {
     "id": "quranradiomalayalam",
@@ -3745,7 +4395,11 @@
       "https://server03.quran-uni.com:7029/stream"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/gurbaniradioindia.jpg"
+    "logo": "https://radiosindia.com/images/gurbaniradioindia.jpg",
+    "tags": [
+      "devotional"
+    ],
+    "offline": true
   },
   {
     "id": "raagam-air-24-7",
@@ -3756,7 +4410,10 @@
     "br": [
       32
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "raagam-air-24-7",
@@ -3767,7 +4424,10 @@
     "br": [
       32
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "raagam-air-247",
@@ -3778,7 +4438,10 @@
     "br": [
       32
     ],
-    "language": "tamil"
+    "language": "tamil",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "radio-24",
@@ -3831,7 +4494,8 @@
       "https://s7.voscast.com:9563/stream"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/radioangelos.jpg"
+    "logo": "https://radiosindia.com/images/radioangelos.jpg",
+    "offline": true
   },
   {
     "id": "radio-asikakana",
@@ -3862,7 +4526,11 @@
       "https://stream.zeno.fm/rdcci38kky4vv"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/radioayyappa.jpg"
+    "logo": "https://radiosindia.com/images/radioayyappa.jpg",
+    "tags": [
+      "devotional"
+    ],
+    "offline": true
   },
   {
     "id": "radio-badal",
@@ -3886,7 +4554,10 @@
       192
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/radiobeat.jpg"
+    "logo": "https://radiosindia.com/images/radiobeat.jpg",
+    "tags": [
+      "dance"
+    ]
   },
   {
     "id": "radio-bollywood-gaane-purane",
@@ -3898,7 +4569,11 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/ppqbgfej6skx.jpeg"
+    "logo": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/ppqbgfej6skx.jpeg",
+    "tags": [
+      "retro",
+      "hits"
+    ]
   },
   {
     "id": "radio-bula-masti",
@@ -3919,7 +4594,8 @@
       "https://stream.zeno.fm/gqmh0caknchvv"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/radiocafe.jpg"
+    "logo": "https://radiosindia.com/images/radiocafe.jpg",
+    "offline": true
   },
   {
     "id": "radio-central-24",
@@ -4000,7 +4676,11 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/02/bollywood-dilse.jpg"
+    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/02/bollywood-dilse.jpg",
+    "tags": [
+      "romantic",
+      "hits"
+    ]
   },
   {
     "id": "radioislam",
@@ -4012,7 +4692,11 @@
       96
     ],
     "language": "malayalam",
-    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/islam-malayalam.png"
+    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/islam-malayalam.png",
+    "tags": [
+      "devotional"
+    ],
+    "deleted": true
   },
   {
     "id": "radiokerala",
@@ -4021,7 +4705,8 @@
       "https://streaming.radiokerala.in/listen/radio_kerala/radio.mp3"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/keralaradio1.jpg"
+    "logo": "https://radiosindia.com/images/keralaradio1.jpg",
+    "offline": true
   },
   {
     "id": "radiokeralam",
@@ -4054,7 +4739,11 @@
       48
     ],
     "language": "hindi",
-    "logo": "https://radio.garden/public/icons/ios/ios-appicon-152-152.png"
+    "logo": "https://radio.garden/public/icons/ios/ios-appicon-152-152.png",
+    "tags": [
+      "devotional"
+    ],
+    "deleted": true
   },
   {
     "id": "radiolalsalam",
@@ -4063,7 +4752,8 @@
       "https://stream.zeno.fm/f3nc8x3tywzuv"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/radiolalsalam.jpg"
+    "logo": "https://radiosindia.com/images/radiolalsalam.jpg",
+    "offline": true
   },
   {
     "id": "radiolemonbengaluru",
@@ -4071,7 +4761,8 @@
     "streams": [
       "https://live.sarrit.com:8070/radio.mp3"
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "offline": true
   },
   {
     "id": "radiolemonnz",
@@ -4176,7 +4867,8 @@
       "https://usa15.fastcast4u.com/proxy/radiomall/stream"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/radiomallu.jpg"
+    "logo": "https://radiosindia.com/images/radiomallu.jpg",
+    "offline": true
   },
   {
     "id": "radiomangalam",
@@ -4270,7 +4962,10 @@
     "br": [
       64
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "radio-mirchi-hindi",
@@ -4282,7 +4977,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/radiomirchfiji.jpg"
+    "logo": "https://radiosindia.com/images/radiomirchfiji.jpg",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "radio-mirchi-usa",
@@ -4294,7 +4992,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/mirchi-fm.png"
+    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/mirchi-fm.png",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "radiomythri",
@@ -4327,7 +5028,8 @@
       "https://usa10.fastcast4u.com:8110/;?type=http&nocache=3"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/radionellikanew.jpg"
+    "logo": "https://radiosindia.com/images/radionellikanew.jpg",
+    "offline": true
   },
   {
     "id": "radioneythal",
@@ -4344,7 +5046,11 @@
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_OLIVE_RETRO_S03_SC"
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "retro"
+    ],
+    "offline": true
   },
   {
     "id": "radiopalakkad",
@@ -4404,7 +5110,12 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/retro-bollywood.png"
+    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/retro-bollywood.png",
+    "tags": [
+      "90s",
+      "retro",
+      "hits"
+    ]
   },
   {
     "id": "radio-rimjhim",
@@ -4496,7 +5207,8 @@
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_SUNO_TAMIL_S01.mp3"
     ],
     "language": "tamil",
-    "logo": "https://radiosindia.com/images/radiosunotamil.jpg"
+    "logo": "https://radiosindia.com/images/radiosunotamil.jpg",
+    "offline": true
   },
   {
     "id": "radio-terna-90-4-fm",
@@ -4507,7 +5219,8 @@
     "br": [
       64
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "offline": true
   },
   {
     "id": "radio-udaan",
@@ -4528,7 +5241,8 @@
       "https://stream.zeno.fm/9k5ku7bhb8zuv"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/radiovatakara.jpg"
+    "logo": "https://radiosindia.com/images/radiovatakara.jpg",
+    "offline": true
   },
   {
     "id": "radio-vivid-voice",
@@ -4571,7 +5285,8 @@
       "https://stream.radio.co/s9015a8e16/listen"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/radiowind.jpg"
+    "logo": "https://radiosindia.com/images/radiowind.jpg",
+    "offline": true
   },
   {
     "id": "radio-wow-bollywood",
@@ -4583,7 +5298,10 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/retro-bollywood.png"
+    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/retro-bollywood.png",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "radiofaza",
@@ -4616,7 +5334,8 @@
       "https://playerservices.streamtheworld.com/api/livestream-redirect/OLIVE1063.mp3"
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/radioolive.jpg"
+    "logo": "https://radiosindia.com/images/radioolive.jpg",
+    "offline": true
   },
   {
     "id": "radiovaanam",
@@ -4652,7 +5371,11 @@
       128
     ],
     "language": "hindi",
-    "logo": "https://images.zeno.fm/zeWLa8nKY324oVIfeAaaX9yqbEfJSht6UIfY4arHMlY/rs:fill:304:304/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJREE5TlgtM1FnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRFE5ZFRvc3dnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTc2Nzk1NjI1NDAwMA"
+    "logo": "https://images.zeno.fm/zeWLa8nKY324oVIfeAaaX9yqbEfJSht6UIfY4arHMlY/rs:fill:304:304/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJREE5TlgtM1FnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRFE5ZFRvc3dnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTc2Nzk1NjI1NDAwMA",
+    "tags": [
+      "hits",
+      "artist"
+    ]
   },
   {
     "id": "ragamradio",
@@ -4661,7 +5384,8 @@
       "https://stream.zeno.fm/xwlwqmiogncvv"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/ragamradio1.jpg"
+    "logo": "https://radiosindia.com/images/ragamradio1.jpg",
+    "offline": true
   },
   {
     "id": "rangeela-radio",
@@ -4708,7 +5432,10 @@
       128
     ],
     "language": "malayalam",
-    "logo": "https://zeno.fm/favicon.ico"
+    "logo": "https://zeno.fm/favicon.ico",
+    "tags": [
+      "retro"
+    ]
   },
   {
     "id": "retrobollywood",
@@ -4846,7 +5573,8 @@
       "https://stream.radio.co/s1383afdc9/listen?ver=828256"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/shalomradio.jpg"
+    "logo": "https://radiosindia.com/images/shalomradio.jpg",
+    "offline": true
   },
   {
     "id": "shiva-tattvam",
@@ -4858,7 +5586,10 @@
       128
     ],
     "language": "tamil",
-    "logo": "https://shaivam.org/images/shaivam-logo-2015.png"
+    "logo": "https://shaivam.org/images/shaivam-logo-2015.png",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "shreyaghosal",
@@ -4952,7 +5683,10 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "hits"
+    ]
   },
   {
     "id": "sstamilradio",
@@ -4961,7 +5695,8 @@
       "https://stream.rcast.net/68750"
     ],
     "language": "tamil",
-    "logo": "https://radiosindia.com/images/sstamilradio1.jpg"
+    "logo": "https://radiosindia.com/images/sstamilradio1.jpg",
+    "offline": true
   },
   {
     "id": "subikshafm",
@@ -5062,7 +5797,8 @@
       "https://ice66.securenetsystems.net/TAJ"
     ],
     "language": "hindi",
-    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/10/taj-radio-92_3.jpeg"
+    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/10/taj-radio-92_3.jpeg",
+    "offline": true
   },
   {
     "id": "tamil-2021-latest-hits",
@@ -5074,7 +5810,11 @@
       128
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/hdlogo.jpg"
+    "logo": "https://liveradios.in/wp-content/uploads/hdlogo.jpg",
+    "tags": [
+      "2020s",
+      "hits"
+    ]
   },
   {
     "id": "tamil-amuthu-bakthi-radio",
@@ -5086,7 +5826,10 @@
       32
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/tamilamuthubhakthi.jpg"
+    "logo": "https://liveradios.in/wp-content/uploads/tamilamuthubhakthi.jpg",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "tamil-amuthu-chennai-radio",
@@ -5218,7 +5961,11 @@
       128
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/tamillatesthits.jpg"
+    "logo": "https://liveradios.in/wp-content/uploads/tamillatesthits.jpg",
+    "tags": [
+      "2020s",
+      "hits"
+    ]
   },
   {
     "id": "tamil-old-hits-fm",
@@ -5229,7 +5976,11 @@
     "br": [
       128
     ],
-    "language": "tamil"
+    "language": "tamil",
+    "tags": [
+      "retro",
+      "hits"
+    ]
   },
   {
     "id": "tamil-panpalai-gold",
@@ -5241,7 +5992,10 @@
       64
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/Tamil-Panpalai.jpg"
+    "logo": "https://liveradios.in/wp-content/uploads/Tamil-Panpalai.jpg",
+    "tags": [
+      "retro"
+    ]
   },
   {
     "id": "tamil-ragam",
@@ -5265,7 +6019,8 @@
       128
     ],
     "language": "tamil",
-    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/tamilsun-fm.png"
+    "logo": "https://cdn.instant.audio/images/logos/radioindia-org/tamilsun-fm.png",
+    "offline": true
   },
   {
     "id": "tamil-murasam-fm",
@@ -5332,7 +6087,8 @@
     "streams": [
       "https://centova71.instainternet.com/proxy/tcrliveradio?mp=/stream"
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "offline": true
   },
   {
     "id": "thaalamradio",
@@ -5341,7 +6097,8 @@
       "https://thaalam.tamilfmradios.com/live"
     ],
     "language": "malayalam",
-    "logo": "https://radiosindia.com/images/thaalamfm3.jpg"
+    "logo": "https://radiosindia.com/images/thaalamfm3.jpg",
+    "offline": true
   },
   {
     "id": "thaalam-radio",
@@ -5350,7 +6107,8 @@
       "https://thaalam.out.airtime.pro/thaalam_b"
     ],
     "language": "tamil",
-    "logo": "https://radiosindia.com/images/thaalamfm3.jpg"
+    "logo": "https://radiosindia.com/images/thaalamfm3.jpg",
+    "offline": true
   },
   {
     "id": "thandora-fm",
@@ -5369,7 +6127,8 @@
     "streams": [
       "https://usa14.fastcast4u.com/proxy/bobbygeo?mp=/;"
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "offline": true
   },
   {
     "id": "thavakalai-radio",
@@ -5498,7 +6257,10 @@
     "br": [
       128
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "translation-of-the-quran-in-malayalam",
@@ -5509,7 +6271,10 @@
     "br": [
       128
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "translation-of-the-quran-in-tamil",
@@ -5520,7 +6285,10 @@
     "br": [
       128
     ],
-    "language": "tamil"
+    "language": "tamil",
+    "tags": [
+      "devotional"
+    ]
   },
   {
     "id": "trt-tamil-oli-fm",
@@ -5657,7 +6425,8 @@
       "https://cast1.my-control-panel.com/proxy/geethan3/stream"
     ],
     "language": "tamil",
-    "logo": "https://radiosindia.com/images/vaagaifm.jpg"
+    "logo": "https://radiosindia.com/images/vaagaifm.jpg",
+    "offline": true
   },
   {
     "id": "valipokan-fm",
@@ -5739,7 +6508,10 @@
       94
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/vividhbharathi.jpg"
+    "logo": "https://radiosindia.com/images/vividhbharathi.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "vividh-bharati-bhopal",
@@ -5747,7 +6519,10 @@
     "streams": [
       "https://radio.wavespb.com/live/f717aeec095b1dd3/f717aeec095b1dd3.m3u8"
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "vividh-bharati-chennai",
@@ -5757,7 +6532,10 @@
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/chunklist.m3u8"
     ],
     "language": "tamil",
-    "logo": "https://liveradios.in/wp-content/uploads/vividhbharathi.jpg"
+    "logo": "https://liveradios.in/wp-content/uploads/vividhbharathi.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "vividh-bharati-indore",
@@ -5765,7 +6543,10 @@
     "streams": [
       "https://radio.wavespb.com/live/69e63fd82c38e06a/69e63fd82c38e06a.m3u8"
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "vividh-bharati-jaipur",
@@ -5773,7 +6554,10 @@
     "streams": [
       "https://radio.wavespb.com/live/72d34573791c739b/72d34573791c739b.m3u8"
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "vividh-bharati-jamshedpur",
@@ -5781,7 +6565,10 @@
     "streams": [
       "https://radio.wavespb.com/live/ce9c6a3206b624a7/ce9c6a3206b624a7.m3u8"
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "vbmalayalam",
@@ -5790,7 +6577,10 @@
       "https://radio.wavespb.com/live/ad3a8436a329e2d6/ad3a8436a329e2d6.m3u8"
     ],
     "akv": "VB MALAYALAM",
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "vividh-bharati-patna",
@@ -5799,7 +6589,10 @@
       "https://radio.wavespb.com/live/e82b2584f0277bda/e82b2584f0277bda.m3u8"
     ],
     "language": "hindi",
-    "logo": "https://radiosindia.com/images/vividhbharathi.jpg"
+    "logo": "https://radiosindia.com/images/vividhbharathi.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "vividh-bharati-raipur",
@@ -5807,7 +6600,10 @@
     "streams": [
       "https://radio.wavespb.com/live/425403fbfe2280f4/425403fbfe2280f4.m3u8"
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "vividh-bharati-ranchi",
@@ -5816,7 +6612,10 @@
       "https://radio.wavespb.com/live/d839e1ea3f3fd644/d839e1ea3f3fd644.m3u8"
     ],
     "language": "hindi",
-    "logo": "https://liveradios.in/wp-content/uploads/vividhbharathi.jpg"
+    "logo": "https://liveradios.in/wp-content/uploads/vividhbharathi.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "vividh-bharati-thiruvananthapuram",
@@ -5827,7 +6626,10 @@
     "br": [
       94
     ],
-    "language": "malayalam"
+    "language": "malayalam",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "vividh-bharti-mumbai",
@@ -5839,7 +6641,10 @@
       32
     ],
     "language": "hindi",
-    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/07/vividh-bharathi-mumbai.jpg"
+    "logo": "https://onlineradiohub.com/wp-content/uploads/2023/07/vividh-bharathi-mumbai.jpg",
+    "tags": [
+      "news"
+    ]
   },
   {
     "id": "vividhbharathitamil",
@@ -5871,7 +6676,8 @@
     "streams": [
       "https://s6.citrus3.com:8396/stream"
     ],
-    "language": "hindi"
+    "language": "hindi",
+    "offline": true
   },
   {
     "id": "worldtoworldradio",
